@@ -21,25 +21,29 @@ To see in [Google scholar](https://scholar.google.com/citations?user=u2s6GQwAAAA
 ### 2020 - Now
 
 
-22\. "First-Principles and Interpretable Machine-Learning-Guided Design Rules for Frustrated Magnetic Delafossites"  
+23\. "First-Principles and Interpretable Machine-Learning-Guided Design Rules for Frustrated Magnetic Delafossites"  
     ___Do Hoon Kiem___, Sinchul Yeom, Kayahan Saritas, Fernando A. Reboredo, Mina Yoon  
     (submitted)
 
-21\. "Pressure-Driven Superconductivity and Emergent Topological Phases in MPX3 (M=Fe, Ni; X=S, Se)"  
+22\. "Pressure-Driven Superconductivity and Emergent Topological Phases in MPX3 (M=Fe, Ni; X=S, Se)"  
     Chulwan Lee, Yoon-Gu Kang, ___Do Hoon Kiem___, Myung Joon Han  
     (submitted)
 
-20\. "Above-Room-Temperature Magnetic Ordering in Alkali Metal–Doped MoTe2"  
+21\. "Above-Room-Temperature Magnetic Ordering in Alkali Metal–Doped MoTe2"  
     Ibrahim Abdelwahab, A. H. M. Abdul Wasey, Nicholas Lin Quan Cheng, Runrun Xu, Keian Noori, ___Do Hoon Kiem___, Myung Joon Han, Yihan Wu, Fengyuan Xuan, Kian Ping Loh, Su Ying Quek  
     (submitted)
 
-19\. "Pseudo tunnel magnetoresistance behaviour in largely twisted thin Fe3GeTe2"  
+20\. "Pseudo tunnel magnetoresistance behaviour in largely twisted thin Fe3GeTe2"  
     Reiji Obata, Haiming Sun, Chihiro Tomatsu, Mioko Kosugi, T. Kikkawa, Kenji Watanabe, Takashi Taniguchi, Kazu Suenaga, ___Do Hoon Kiem___, Myung Joon Han, Eiji Saitoh, Shigeo Maruyama, Kazuhiko Hirakawa, Junji Haruyama  
     (submitted)
 
-18\. "Magnetic properties of Cs2IrCl6 and new insights into the microscopic interactions upon alkali substitution in the face-centered-cubic antiferromagnets A2IrCl6"  
+19\. "Magnetic properties of Cs2IrCl6 and new insights into the microscopic interactions upon alkali substitution in the face-centered-cubic antiferromagnets A2IrCl6"  
     Wei Tian†, ___Do Hoon Kiem___†, Qiang Chen, Satoshi Okamoto, Tom Berlijn, Joey Lussier, Christopher R. Wiebe, Haidong Zhou, Kemp W. Plumb, Jungho Kim, Adam A. Aczel  
     (submitted)
+
+18\. "Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe"  
+    ___Do Hoon Kiem___, Parul R. Raghuvanshi, David S. Parker, Lucas Lindsay, Valentino R. Cooper, Tom Berlijn  
+    [arXiv:2611.33544](https://arxiv.org/abs/2611.33544) (2026)   
 
 17\. "From RuP3SiO11 to Ideal Geometry: Parallel-Face Octahedra for Kitaev-Dominated Interactions"  
     ___Do Hoon Kiem___, Satoshi Okamoto, Tom Berlijn  
